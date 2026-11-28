@@ -11,8 +11,8 @@
     "github": "daxi20",
     "email": "noc.brnic@zhuantou.com.cn"
   },
-  "metadata_url": "https://idp.zhuantou.com.cn/api/saml/metadata?app_id=10",
-  "entity_id": "https://idp.zhuantou.com.cn/api/saml/metadata",
+  "metadata_url": "https://idp.zhuantou.com.cn/api/saml/10000002/metadata",
+  "entity_id": "https://idp.zhuantou.com.cn/api/saml/10000002/metadata",
   "sub_source": "nameid",
   "email_attribute_verified": true,
   "domain": "zhuantou.com.cn",
