@@ -7,7 +7,9 @@ import { lookupTxt, provenIdpDomains } from "../registry/domains.js";
 import { now } from "../lib/http.js";
 
 export const BLOCKLISTS = {
-  urlhaus: "https://urlhaus.abuse.ch/downloads/hostfile/",
+  // URLhaus data through the malware-filter mirror: since 2026-10-21 the
+  // abuse.ch file exports need an Auth-Key and the old URL answers 410.
+  urlhaus: "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-hosts.txt",
   openphish: "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
 };
 

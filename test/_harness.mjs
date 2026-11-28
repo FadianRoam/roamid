@@ -134,7 +134,7 @@ export async function setup({ idps: idpSpecs, clients, txt = {}, registryExtra =
       const body = h.wellKnown[u.host];
       return body ? new Response(body) : new Response("not found", { status: 404 });
     }
-    if (u.host === "urlhaus.abuse.ch" || u.host === "raw.githubusercontent.com") return new Response(h.blocklist[u.host] || "");
+    if (u.host === "malware-filter.gitlab.io" || u.host === "raw.githubusercontent.com") return new Response(h.blocklist[u.host] || "");
     for (const idp of Object.values(h.idps)) if (u.host === idp.host) return idp.handle(req);
     return new Response("no route", { status: 599 });
   };
