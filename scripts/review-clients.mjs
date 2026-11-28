@@ -10,7 +10,7 @@ import { lookupTxt as dohTxt } from "../src/registry/domains.js";
 import { proofName, proofValue } from "../src/registry/validate.js";
 
 export const LIVE = process.env.ROAMID_URL || "https://id.fadianro.am";
-export const LISTS = ["https://urlhaus.abuse.ch/downloads/hostfile/", "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt"];
+export const LISTS = ["https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-hosts.txt", "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt"];
 
 export async function blockSet(fetchFn) {
   const set = new Map();

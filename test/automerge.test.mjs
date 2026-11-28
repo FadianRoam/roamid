@@ -91,7 +91,7 @@ function net({ apps = true, lists = true, txt = {} } = {}) {
   const fetchFn = async (url) => {
     const u = new URL(url);
     if (u.pathname === "/apps.json") return apps ? Response.json({ apps: [{ client_id: "app-x1", name: { en: "Taken Name" } }], banned_domains: ["bad.example"], saml_entities: [{ client_id: "app-s1", entity_id: "https://wiki.held.example.org/saml" }] }) : new Response("down", { status: 503 });
-    if (u.host === "urlhaus.abuse.ch" || u.host === "raw.githubusercontent.com") return lists ? new Response("") : new Response("down", { status: 502 });
+    if (u.host === "malware-filter.gitlab.io" || u.host === "raw.githubusercontent.com") return lists ? new Response("") : new Response("down", { status: 502 });
     if (u.host === "cloudflare-dns.com") return Response.json({ Status: 0, Answer: [{ type: 1, data: "192.0.2.1" }] });
     return new Response("nf", { status: 404 });
   };

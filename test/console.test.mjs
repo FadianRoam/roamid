@@ -362,7 +362,7 @@ test("fail closed: no application becomes active before the block lists have loa
 
 test("block list: a listed host refuses the application", async () => {
   const h = await consoleSetup();
-  h.blocklist["urlhaus.abuse.ch"] = "127.0.0.1\tapp.example.org\n";
+  h.blocklist["malware-filter.gitlab.io"] = "127.0.0.1\tapp.example.org\n";
   const { refreshBlocklists, resetListMemo } = await import("../src/apps/review.js");
   await refreshBlocklists(h.env, { force: true }); resetListMemo();
   await consoleLogin(h, USERS.alice);
